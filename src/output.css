@@ -822,6 +822,9 @@
     }
   }
   @media (width >= 48rem) {
+    .md\:right-65 {
+      right: calc(var(--spacing) * 65);
+    }
     .md\:mx-auto {
       margin-inline: auto;
     }
